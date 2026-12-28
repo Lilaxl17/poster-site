@@ -28,3 +28,7 @@
 @keyframes tablet-star-float { from { transform: rotate(0deg) translateX(12px) rotate(0deg); } to { transform: rotate(360deg) translateX(12px) rotate(-360deg); } }
 @media (max-width: 1024px) and (prefers-reduced-motion: no-preference) { .poster-tablet-star { animation-name: tablet-star-float; } }
 @media (min-width: 1025px) and (prefers-reduced-motion: no-preference) { .poster-star { animation-name: tablet-star-float; } }
+@keyframes phone-star-float { from { transform: rotate(0deg) translateX(6px) rotate(0deg); } to { transform: rotate(360deg) translateX(6px) rotate(-360deg); } }
+@media (max-width: 600px) and (prefers-reduced-motion: no-preference) { .poster-tablet-star { animation-name: phone-star-float; } }
+@keyframes phone-logo-float { from { transform: rotate(0deg) translateX(3px) rotate(0deg); } to { transform: rotate(360deg) translateX(3px) rotate(-360deg); } }
+@media (max-width: 600px) and (prefers-reduced-motion: no-preference) { .poster-logo { animation-name: phone-logo-float; } }
