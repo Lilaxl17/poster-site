@@ -1053,3 +1053,5 @@ body {
         z-index: 1;
     }
 }
+
+@media (max-width: 600px) { .poster .poster-hand-top-right, .poster .poster-hand-bottom-right { right: 5.1%; } .poster .poster-hand-bottom-left { top: 77.7%; } .poster .poster-logo { top: 0vw; right: 2%; } }
