@@ -1,0 +1,1055 @@
+body {
+    margin: 0;
+}
+
+.poster {
+    position: relative;
+    width: 100%;
+}
+
+.poster img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.poster .poster-logo {
+    position: absolute;
+    top: 0.5%;
+    right: 4.2%;
+    width: 26.5%;
+}
+
+@media (max-width: 1024px) {
+    .poster .poster-logo {
+        top: 3vw;
+        right: 0%;
+        width: 40%;
+    }
+}
+
+.poster-title {
+    position: absolute;
+    top: 3.7%;
+    left: 4.1%;
+    width: 28.5%;
+    height: auto;
+}
+
+@media (max-width: 1024px) {
+    .poster-title {
+        display: none;
+    }
+}
+
+.poster .poster-star {
+    position: absolute;
+    height: auto;
+}
+
+.poster .poster-star-1 {
+    left: 7.9%;
+    top: 51.6%;
+    width: 12.9%;
+}
+
+.poster .poster-star-2 {
+    left: 23.7%;
+    top: 53.2%;
+    width: 20.2%;
+}
+
+.poster .poster-star-3 {
+    left: 34.2%;
+    top: 69.8%;
+    width: 10.3%;
+}
+
+@media (max-width: 1024px) {
+    .poster .poster-star {
+        display: none;
+    }
+}
+
+.poster .poster-astronaut {
+    position: absolute;
+    left: 77%;
+    top: 27.35%;
+    width: 14.68%;
+    height: auto;
+}
+
+@media (max-width: 1024px) {
+    .poster .poster-astronaut {
+        display: none;
+    }
+}
+
+.poster .poster-astronaut {
+    left: 77.4%;
+    top: 27.16%;
+    width: 13.89%;
+    aspect-ratio: 210 / 172;
+}
+
+.poster .poster-astronaut img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: auto;
+}
+
+.poster .poster-astronaut .orbit-lower {
+    animation: lower-orbit 5s ease-in-out infinite;
+}
+
+.poster .poster-astronaut .orbit-upper {
+    animation: upper-orbit 4s ease-in-out infinite;
+}
+
+@keyframes lower-orbit {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+
+    25% {
+        transform: translate(3.8%, -1.16%);
+    }
+
+    50% {
+        transform: translate(0, -2.32%);
+    }
+
+    75% {
+        transform: translate(-3.8%, -1.16%);
+    }
+}
+
+@keyframes upper-orbit {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+
+    25% {
+        transform: translate(-2.86%, 1.16%);
+    }
+
+    50% {
+        transform: translate(0, 2.32%);
+    }
+
+    75% {
+        transform: translate(2.86%, 1.16%);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .poster .poster-astronaut .orbit-lower, .poster .poster-astronaut .orbit-upper {
+        animation: none;
+    }
+}
+
+.poster .poster-astronaut {
+    animation: astronaut-sway 4s ease-in-out infinite;
+}
+
+@keyframes astronaut-sway {
+    0%, 100% {
+        transform: translateX(-8%);
+    }
+
+    50% {
+        transform: translateX(8%);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .poster .poster-astronaut {
+        animation: none;
+    }
+}
+
+.poster .poster-train-assembly {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+@media (max-width: 1024px) {
+    .poster .poster-train-assembly {
+        display: none;
+    }
+}
+
+.poster-train-assembly image[href*="train-ring-"] {
+    animation: train-orbit-a 5s ease-in-out infinite;
+}
+
+.poster-train-assembly image[href*="train-ring-2"], .poster-train-assembly image[href*="train-ring-4"], .poster-train-assembly image[href*="train-ring-6"] {
+    animation-name: train-orbit-b;
+    animation-duration: 4s;
+}
+
+.poster-train-assembly image[href*="train-ring-2"] {
+    animation-delay: -0.5s;
+}
+
+.poster-train-assembly image[href*="train-ring-3"] {
+    animation-delay: -1s;
+}
+
+.poster-train-assembly image[href*="train-ring-4"] {
+    animation-delay: -1.5s;
+}
+
+.poster-train-assembly image[href*="train-ring-5"] {
+    animation-delay: -2s;
+}
+
+.poster-train-assembly image[href*="train-ring-6"] {
+    animation-delay: -2.5s;
+}
+
+.poster-train-assembly image[href*="train-ring-7"] {
+    animation-delay: -3s;
+}
+
+@keyframes train-orbit-a {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+
+    25% {
+        transform: translate(8px, -2px);
+    }
+
+    50% {
+        transform: translate(0, -4px);
+    }
+
+    75% {
+        transform: translate(-8px, -2px);
+    }
+}
+
+@keyframes train-orbit-b {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+
+    25% {
+        transform: translate(-6px, 2px);
+    }
+
+    50% {
+        transform: translate(0, 4px);
+    }
+
+    75% {
+        transform: translate(6px, 2px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .poster-train-assembly image[href*="train-ring-"] {
+        animation: none;
+    }
+}
+
+/* Move the clipped front and its clip together with the matching back. */
+.poster-train-assembly g[clip-path] image[href*="train-ring-"] {
+    animation: none;
+}
+
+.poster-train-assembly g[clip-path]:has(image[href*="train-ring-"]) {
+    animation: train-orbit-a 5s ease-in-out infinite;
+}
+
+.poster-train-assembly g[clip-path]:has(image[href*="train-ring-2"]), .poster-train-assembly g[clip-path]:has(image[href*="train-ring-4"]), .poster-train-assembly g[clip-path]:has(image[href*="train-ring-6"]) {
+    animation-name: train-orbit-b;
+    animation-duration: 4s;
+}
+
+.poster-train-assembly g[clip-path]:has(image[href*="train-ring-2"]) {
+    animation-delay: -0.5s;
+}
+
+.poster-train-assembly g[clip-path]:has(image[href*="train-ring-3"]) {
+    animation-delay: -1s;
+}
+
+.poster-train-assembly g[clip-path]:has(image[href*="train-ring-4"]) {
+    animation-delay: -1.5s;
+}
+
+.poster-train-assembly g[clip-path]:has(image[href*="train-ring-5"]) {
+    animation-delay: -2s;
+}
+
+.poster-train-assembly g[clip-path]:has(image[href*="train-ring-6"]) {
+    animation-delay: -2.5s;
+}
+
+.poster-train-assembly g[clip-path]:has(image[href*="train-ring-7"]) {
+    animation-delay: -3s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .poster-train-assembly g[clip-path]:has(image[href*="train-ring-"]) {
+        animation: none;
+    }
+}
+
+/* Keep the moving front arcs between the wheels. */
+.poster-train-assembly > image[href*="train-ring-3"], .poster-train-assembly g[clip-path]:has(image[href*="train-ring-3"]) {
+    --ring-x: -52px;
+}
+
+.poster-train-assembly > image[href*="train-ring-4"], .poster-train-assembly g[clip-path]:has(image[href*="train-ring-4"]) {
+    --ring-x: -50px;
+}
+
+.poster-train-assembly > image[href*="train-ring-5"], .poster-train-assembly g[clip-path]:has(image[href*="train-ring-5"]) {
+    --ring-x: 73px;
+}
+
+.poster-train-assembly > image[href*="train-ring-6"], .poster-train-assembly g[clip-path]:has(image[href*="train-ring-6"]) {
+    --ring-x: 45px;
+}
+
+.poster-train-assembly > image[href*="train-ring-7"], .poster-train-assembly g[clip-path]:has(image[href*="train-ring-7"]) {
+    --ring-x: 64px;
+}
+
+@keyframes train-orbit-a {
+    0%, 100% {
+        transform: translate(var(--ring-x, 0px), 0);
+    }
+
+    25% {
+        transform: translate(calc(var(--ring-x, 0px) + 12px), -3px);
+    }
+
+    50% {
+        transform: translate(var(--ring-x, 0px), -6px);
+    }
+
+    75% {
+        transform: translate(calc(var(--ring-x, 0px) - 12px), -3px);
+    }
+}
+
+@keyframes train-orbit-b {
+    0%, 100% {
+        transform: translate(var(--ring-x, 0px), 0);
+    }
+
+    25% {
+        transform: translate(calc(var(--ring-x, 0px) - 9px), 3px);
+    }
+
+    50% {
+        transform: translate(var(--ring-x, 0px), 6px);
+    }
+
+    75% {
+        transform: translate(calc(var(--ring-x, 0px) + 9px), 3px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .poster-train-assembly > image[href*="train-ring-"], .poster-train-assembly g[clip-path]:has(image[href*="train-ring-"]) {
+        transform: translateX(var(--ring-x, 0px));
+    }
+}
+
+/* Extend the front masks beyond both train edges to avoid moving seams. */
+.poster-train-assembly [id^="tf"] rect {
+    y: 700px;
+    height: 210px;
+}
+
+.poster-train-assembly image[href*="train-ring-1"], .poster-train-assembly g[clip-path]:has(image[href*="train-ring-1"]), .poster-train-assembly image[href*="train-ring-2"], .poster-train-assembly g[clip-path]:has(image[href*="train-ring-2"]) {
+    --ring-x: 145px;
+}
+
+.poster-train-assembly image[href*="train-ring-3"], .poster-train-assembly g[clip-path]:has(image[href*="train-ring-3"]) {
+    --ring-x: 93px;
+}
+
+.poster-train-assembly image[href*="train-ring-4"], .poster-train-assembly g[clip-path]:has(image[href*="train-ring-4"]) {
+    --ring-x: 95px;
+}
+
+.poster-train-assembly image[href*="train-ring-5"], .poster-train-assembly g[clip-path]:has(image[href*="train-ring-5"]) {
+    --ring-x: 53px;
+}
+
+.poster-train-assembly image[href*="train-ring-6"], .poster-train-assembly g[clip-path]:has(image[href*="train-ring-6"]) {
+    --ring-x: 37px;
+}
+
+.poster-train-assembly image[href*="train-ring-7"], .poster-train-assembly g[clip-path]:has(image[href*="train-ring-7"]) {
+    --ring-x: 62px;
+}
+
+/* Lower the three small rings together with their clipped fronts. */
+.poster-train-assembly image[href*="train-ring-2"] {
+    y: 660px;
+}
+
+.poster-train-assembly image[href*="train-ring-4"] {
+    y: 660px;
+}
+
+.poster-train-assembly image[href*="train-ring-6"] {
+    y: 650px;
+}
+
+.poster .poster-phrase {
+    position: absolute;
+    height: auto;
+}
+
+.poster .poster-phrase-first {
+    left: 61.97%;
+    top: 72.73%;
+    width: 26.06%;
+}
+
+.poster .poster-phrase-second {
+    left: 60.99%;
+    top: 75.70%;
+    width: 28.18%;
+}
+
+@media (max-width: 1024px) {
+    .poster .poster-phrase {
+        display: none;
+    }
+}
+
+@media (min-width: 1025px) {
+    .poster .poster-hand-top-right {
+        translate: 0 0.75vw;
+    }
+}
+
+@media (max-width: 1024px) {
+    .poster .poster-phrase {
+        display: block;
+    }
+
+    .poster .poster-phrase-first {
+        left: 42.7%;
+        top: 73.9%;
+        width: 40.4%;
+    }
+
+    .poster .poster-phrase-second {
+        left: 41.4%;
+        top: 75.9%;
+        width: 43.8%;
+    }
+}
+
+/* Keep both lines moving while offsetting their phases. */
+.poster .poster-phrase-first, .poster .poster-phrase-second {
+    animation: phrase-sway 4s ease-in-out infinite;
+}
+
+.poster .poster-phrase-second {
+    animation-delay: -1s;
+}
+
+@keyframes phrase-sway {
+    0%, 100% {
+        transform: translateX(-3%);
+    }
+
+    50% {
+        transform: translateX(3%);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .poster .poster-phrase-first, .poster .poster-phrase-second {
+        animation: none;
+    }
+}
+
+.poster .poster-triangle {
+    position: absolute;
+    height: auto;
+    pointer-events: none;
+}
+
+.poster .poster-triangle-red {
+    left: 51.6%;
+    top: 53.5%;
+    width: 28.7%;
+}
+
+.poster .poster-triangle-blue {
+    left: 71.9%;
+    top: 59%;
+    width: 24.4%;
+}
+
+.poster .poster-triangle-yellow {
+    left: 61%;
+    top: 75.5%;
+    width: 23.2%;
+}
+
+@media (max-width: 1024px) {
+    .poster .poster-triangle-red {
+        left: 26.6%;
+        top: calc(73.9% - 39.8vw);
+        width: 44.5%;
+    }
+
+    .poster .poster-triangle-blue {
+        left: 58.1%;
+        top: calc(73.9% - 28.4vw);
+        width: 37.8%;
+    }
+
+    .poster .poster-triangle-yellow {
+        left: 41.2%;
+        top: calc(73.9% + 5.7vw);
+        width: 36%;
+    }
+}
+
+.poster .poster-triangle-yellow {
+    translate: 0 4%;
+}
+
+.poster .poster-triangle {
+    animation: triangle-spin 12s linear infinite;
+}
+
+@keyframes triangle-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .poster .poster-triangle {
+        animation: none;
+    }
+}
+
+.poster .poster-triangle-blue {
+    translate: 0 calc(-20% + 70px);
+}
+
+.poster .poster-hand {
+    position: absolute;
+    height: auto;
+    pointer-events: none;
+}
+
+.poster .poster-hand-top-left {
+    left: 54%;
+    top: calc(72.73% - 4.5vw);
+    width: 14.2%;
+}
+
+.poster .poster-hand-top-right {
+    right: 4%;
+    top: calc(72.73% - 4.5vw);
+    width: 10.2%;
+}
+
+.poster .poster-hand-bottom-left {
+    left: 54%;
+    top: calc(72.73% + 6.7vw);
+    width: 12.2%;
+}
+
+.poster .poster-hand-bottom-right {
+    right: 4%;
+    top: calc(72.73% + 6.7vw);
+    width: 16.1%;
+}
+
+@media (max-width: 1024px) {
+    .poster .poster-hand-top-left {
+        left: 30.3%;
+        top: calc(73.9% - 7vw);
+        width: 22%;
+    }
+
+    .poster .poster-hand-top-right {
+        right: 4.7%;
+        top: calc(73.9% - 7vw);
+        width: 15.8%;
+    }
+
+    .poster .poster-hand-bottom-left {
+        left: 30.3%;
+        top: calc(73.9% + 10.4vw);
+        width: 18.9%;
+    }
+
+    .poster .poster-hand-bottom-right {
+        right: 4.7%;
+        top: calc(73.9% + 10.4vw);
+        width: 25%;
+    }
+}
+
+/* The tablet background already contains these hands. */
+@media (max-width: 1024px) {
+    .poster .poster-hand {
+        display: none;
+    }
+}
+
+@media (min-width: 1025px) {
+    .poster .poster-hand-top-left, .poster .poster-hand-bottom-left {
+        left: 54%;
+    }
+
+    .poster .poster-hand-top-right, .poster .poster-hand-bottom-right {
+        right: 3.8%;
+    }
+}
+
+@media (min-width: 1025px) {
+    .poster .poster-hand-bottom-left {
+        translate: 0 1.1vw;
+    }
+
+    .poster .poster-hand-bottom-right, .poster .poster-hand-top-left {
+        translate: 0 0.3vw;
+    }
+}
+
+/* Keep each arm anchored at its outer edge when scaled. */
+.poster .poster-hand-top-left, .poster .poster-hand-bottom-left {
+    transform-origin: left center;
+}
+
+.poster .poster-hand-top-right, .poster .poster-hand-bottom-right {
+    transform-origin: right center;
+}
+
+/* Scale horizontally from the fixed outer edge of each arm. */
+.poster .poster-hand {
+    animation: hand-reach 4s ease-in-out infinite;
+}
+
+@keyframes hand-reach {
+    0%, 100% {
+        transform: scaleX(1);
+    }
+
+    50% {
+        transform: scaleX(0.75);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .poster .poster-hand {
+        animation: none;
+    }
+}
+
+@media (max-width: 1024px) {
+    .poster .poster-triangle-blue {
+        translate: 0 calc(-20% + 7vw);
+    }
+}
+
+@media (max-width: 1024px) {
+    .poster .poster-triangle-red {
+        translate: -2vw 0;
+    }
+}
+
+.poster .poster-tablet-star {
+    display: none;
+}
+
+@media (max-width: 1024px) {
+    .poster .poster-tablet-star {
+        display: block;
+    }
+
+    .poster .poster-tablet-star-1 {
+        left: 4.8%;
+        top: 94.8vw;
+        width: 33.4%;
+    }
+
+    .poster .poster-tablet-star-2 {
+        left: 26.7%;
+        top: 96.5vw;
+        width: 46%;
+    }
+
+    .poster .poster-tablet-star-3 {
+        left: 46.4%;
+        top: 133vw;
+        width: 26.5%;
+    }
+}
+
+.poster .poster-astronaut-tablet {
+    display: none;
+}
+
+@media (max-width: 1024px) {
+    .poster .poster-astronaut-tablet {
+        display: block;
+        left: 67.3%;
+        top: 17.20%;
+        width: 20%;
+        aspect-ratio: 152 / 126;
+    }
+}
+
+@keyframes lower-orbit-tablet {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+
+    25% {
+        transform: translate(4.75%, -1.45%);
+    }
+
+    50% {
+        transform: translate(0, -2.9%);
+    }
+
+    75% {
+        transform: translate(-4.75%, -1.45%);
+    }
+}
+
+@media (max-width: 1024px) and (prefers-reduced-motion: no-preference) {
+    .poster .poster-astronaut-tablet .orbit-lower {
+        animation-name: lower-orbit-tablet;
+    }
+}
+
+.poster .poster-tablet-train {
+    display: none;
+}
+
+@media (max-width: 1024px) {
+    .poster .poster-tablet-train {
+        display: block;
+        position: absolute;
+        left: 6%;
+        top: 56.6vw;
+        width: 86%;
+        height: auto;
+        z-index: 1;
+        pointer-events: none;
+    }
+
+    .poster .poster-astronaut-tablet {
+        z-index: 1;
+    }
+}
+
+.poster-tablet-train .tablet-train-ring {
+    animation: tablet-train-orbit-a 8s ease-in-out infinite;
+}
+
+.poster-tablet-train .tr2 {
+    animation-name: tablet-train-orbit-b;
+    animation-duration: 7s;
+    animation-delay: -1s;
+}
+
+.poster-tablet-train .tr3 {
+    animation-duration: 9s;
+    animation-delay: -2s;
+}
+
+.poster-tablet-train .tr4 {
+    animation-name: tablet-train-orbit-b;
+    animation-duration: 8s;
+    animation-delay: -3s;
+}
+
+@keyframes tablet-train-orbit-a {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+
+    25% {
+        transform: translate(8px, -4px);
+    }
+
+    50% {
+        transform: translate(0, -8px);
+    }
+
+    75% {
+        transform: translate(-8px, -4px);
+    }
+}
+
+@keyframes tablet-train-orbit-b {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+
+    25% {
+        transform: translate(-6px, 4px);
+    }
+
+    50% {
+        transform: translate(0, 8px);
+    }
+
+    75% {
+        transform: translate(6px, 4px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .poster-tablet-train .tablet-train-ring {
+        animation: none;
+    }
+}
+
+.poster .desktop-balustrade {
+    position: absolute;
+    left: 77%;
+    top: 14.64%;
+    width: 36.96%;
+    height: auto;
+    clip-path: inset(0 37.77% 0 0);
+    pointer-events: none;
+}
+
+@media (max-width: 1024px) {
+    .poster .desktop-balustrade {
+        display: none;
+    }
+}
+
+/* Stronger tablet train-ring motion, matching the desktop amplitude. */
+@keyframes tablet-train-orbit-a {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+
+    25% {
+        transform: translate(12px, -6px);
+    }
+
+    50% {
+        transform: translate(0, -12px);
+    }
+
+    75% {
+        transform: translate(-12px, -6px);
+    }
+}
+
+@keyframes tablet-train-orbit-b {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+
+    25% {
+        transform: translate(-9px, 6px);
+    }
+
+    50% {
+        transform: translate(0, 12px);
+    }
+
+    75% {
+        transform: translate(9px, 6px);
+    }
+}
+
+.poster .tablet-platform {
+    display: none;
+}
+
+@media (max-width: 1024px) {
+    .poster .tablet-platform {
+        display: block;
+        position: absolute;
+        left: 65%;
+        top: 30.2vw;
+        width: 35%;
+        height: 70.75vw;
+        object-fit: cover;
+        object-position: left top;
+        z-index: 20;
+        pointer-events: none;
+    }
+}
+
+.poster .poster-floating-astronaut {
+    display: none;
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .poster .poster-floating-astronaut {
+        display: block;
+        position: absolute;
+        left: 86%;
+        top: 138.2vw;
+        width: 11.5%;
+        height: auto;
+        z-index: 1;
+        pointer-events: none;
+    }
+}
+
+@keyframes floating-astronaut-bob {
+    0%, 100% {
+        transform: translateY(-1vw);
+    }
+
+    50% {
+        transform: translateY(1vw);
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) and (prefers-reduced-motion: no-preference) {
+    .poster .poster-floating-astronaut {
+        animation: floating-astronaut-bob 4s ease-in-out infinite;
+    }
+}
+
+.poster .poster-tablet-four-stars {
+    display: none;
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .poster .poster-tablet-four-stars {
+        display: block;
+        position: absolute;
+        left: 0;
+        top: 161.94vw;
+        width: 100%;
+        height: auto;
+        z-index: 1;
+        pointer-events: none;
+    }
+}
+
+.poster-title-tablet {
+    display: none;
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .poster .poster-title-tablet {
+        display: block;
+        position: absolute;
+        left: 5.5%;
+        top: 7.4vw;
+        width: 44.4%;
+        height: auto;
+        z-index: 10;
+        pointer-events: none;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .poster .poster-hand {
+        display: block;
+    }
+
+    .poster .poster-hand-top-left {
+        left: 31.1%;
+        right: auto;
+        top: 72.1%;
+        width: 21.5%;
+    }
+
+    .poster .poster-hand-top-right {
+        left: auto;
+        right: 5.8%;
+        top: 72.1%;
+        width: 16%;
+    }
+
+    .poster .poster-hand-bottom-left {
+        left: 31.1%;
+        right: auto;
+        top: 77.4%;
+        width: 18%;
+    }
+
+    .poster .poster-hand-bottom-right {
+        left: auto;
+        right: 5.8%;
+        top: 77.4%;
+        width: 24.5%;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .poster .poster-hand-bottom-left, .poster .poster-hand-bottom-right {
+        top: 77.1%;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .poster .poster-hand-top-left {
+        left: 30.9%;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .poster .poster-hand-top-right, .poster .poster-hand-bottom-right {
+        right: 5.6%;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .poster .poster-hand-bottom-right {
+        right: 5.4%;
+        top: 77.3%;
+    }
+}
+
+@media (min-width: 681px) and (max-width: 1024px) {
+    .poster .poster-hand-top-right {
+        top: 72.2%;
+    }
+}
+
+@media (min-width: 681px) and (max-width: 1024px) {
+    .poster .poster-hand {
+        z-index: 0;
+    }
+
+    .poster .poster-triangle {
+        z-index: 1;
+    }
+}
+
+@media (min-width: 681px) and (max-width: 1024px) {
+    .poster .poster-hand-bottom-left {
+        top: 77.7%;
+        left: 30.75%;
+    }
+}
+
+@media (min-width: 1025px) {
+    .poster .poster-hand {
+        z-index: 0;
+    }
+
+    .poster .poster-triangle {
+        z-index: 1;
+    }
+}

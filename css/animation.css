@@ -1,0 +1,30 @@
+.poster-logo { animation: logo-float 3.2s linear infinite; }
+@keyframes logo-float { from { transform: rotate(0deg) translateX(12px) rotate(0deg); } to { transform: rotate(360deg) translateX(12px) rotate(-360deg); } }
+@media (max-width: 1024px) { .poster-logo { animation-name: logo-float-tablet; } }
+@keyframes logo-float-tablet { from { transform: rotate(0deg) translateX(6px) rotate(0deg); } to { transform: rotate(360deg) translateX(6px) rotate(-360deg); } }
+@media (prefers-reduced-motion: reduce) { .poster-logo { animation: none; } }
+.poster-title { overflow: visible; }
+.poster-title path { animation: letter-float 4s ease-in-out infinite; }
+@keyframes letter-float { 0%, 100% { transform: translateY(-8px); } 50% { transform: translateY(8px); } }
+.poster-title path:nth-of-type(1) { animation-duration: 3.8s; animation-delay: -0.2s; }
+.poster-title path:nth-of-type(2) { animation-duration: 4.2s; animation-delay: -1.9s; }
+.poster-title path:nth-of-type(3) { animation-duration: 3.6s; animation-delay: -0.8s; }
+.poster-title path:nth-of-type(4) { animation-duration: 4.5s; animation-delay: -2.9s; }
+.poster-title path:nth-of-type(5) { animation-duration: 3.9s; animation-delay: -1.2s; }
+.poster-title path:nth-of-type(6) { animation-duration: 4.7s; animation-delay: -3.4s; }
+.poster-title path:nth-of-type(7) { animation-duration: 4.1s; animation-delay: -0.5s; }
+.poster-title path:nth-of-type(8) { animation-duration: 3.5s; animation-delay: -2.1s; }
+.poster-title path:nth-of-type(9) { animation-duration: 4.4s; animation-delay: -1.6s; }
+.poster-title path:nth-of-type(10) { animation-duration: 3.7s; animation-delay: -2.8s; }
+.poster-title path:nth-of-type(11) { animation-duration: 4.6s; animation-delay: -0.9s; }
+.poster-title path:nth-of-type(12) { animation-duration: 4s; animation-delay: -3.1s; }
+@media (prefers-reduced-motion: reduce) { .poster-title path { animation: none; } }
+.poster-star { animation: logo-float 3.2s linear infinite; }
+@media (prefers-reduced-motion: reduce) { .poster-star { animation: none; } }
+.poster-star-1, .poster-star-3 { animation-direction: reverse; }
+.poster-star-1 { animation-delay: -0.3s; }
+.poster-star-2 { animation-delay: -1.2s; }
+.poster-star-3 { animation-delay: -2.1s; }
+@keyframes tablet-star-float { from { transform: rotate(0deg) translateX(12px) rotate(0deg); } to { transform: rotate(360deg) translateX(12px) rotate(-360deg); } }
+@media (max-width: 1024px) and (prefers-reduced-motion: no-preference) { .poster-tablet-star { animation-name: tablet-star-float; } }
+@media (min-width: 1025px) and (prefers-reduced-motion: no-preference) { .poster-star { animation-name: tablet-star-float; } }
